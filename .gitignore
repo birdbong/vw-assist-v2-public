@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env*
+# Vectorworks files and their backups are large and stay on the Mac only
+*.vwx
+backups/
+last_result.json
+# Run logs ARE kept in git (logs/ and shows/*/logs/): small, and the run history.
+# Dumps are not: about 1 MB each.
+/dumps/
+# dumps are about 1 MB each and stay on the Mac
+shows/*/dumps/
+# the apply rule record changes every dry press
+dry_runs.json

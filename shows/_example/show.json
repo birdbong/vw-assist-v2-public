@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "event": {
+    "name": "Example Show",
+    "venue": "Example Venue",
+    "date": "1.1.27",
+    "issued": "12.20.26"
+  },
+  "documents": [
+    "Example Show - 1.1.27"
+  ],
+  "circuits": {
+    "scheme": "letter-number",
+    "by_voltage": {
+      "208": "lower",
+      "120": "upper"
+    }
+  },
+  "worksheets": {
+    "suffix": "- Example"
+  },
+  "title_block": {
+    "template_sheet": ""
+  },
+  "sheets": [],
+  "layers": {},
+  "viewports": {},
+  "positions": {
+    "racks": {},
+    "towers": {},
+    "screens": {}
+  },
+  "dump": {
+    "event_text": []
+  }
+}
